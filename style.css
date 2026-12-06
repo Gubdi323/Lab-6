@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 42px 24px 56px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #23312a;
+  background: #ffffff;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 26px;
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.container {
+  display: flex;
+  justify-content: center;      
+  align-items: center;         
+  gap: 24px;                   
+  flex-wrap: wrap;              
+  min-height: 430px;
+  padding: 48px 28px;
+  border: 1px solid #b7d4b4;
+  border-radius: 10px;
+  background-color: #e8f7e4;
+
+  background-image:
+    linear-gradient(rgba(80, 155, 90, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 155, 90, 0.14) 1px, transparent 1px),
+    linear-gradient(rgba(80, 155, 90, 0.22) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(80, 155, 90, 0.22) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
+  box-shadow: 0 8px 24px rgba(33, 72, 40, 0.08);
+}
+
+
+.card {
+  flex: 0 0 200px;
+  width: 200px;
+  max-width: 100%;
+  min-height: 280px;
+  padding: 14px;
+  text-align: center;
+  background: #ffffff;
+  border: 3px solid #26352c;
+  border-radius: 20px;
+  box-shadow: 0 7px 14px rgba(31, 57, 35, 0.13);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 118px;
+  object-fit: contain;          
+  background: #f4f8f3;
+  border: 1px solid #cfdccd;
+  border-radius: 10px;
+}
+
+.card h2 {
+  margin: 14px 0 6px;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: #17231c;
+}
+
+.pret {
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #4e744f;
+}
+
+.card button {
+  margin-top: auto;
+  padding: 9px 22px;
+  border: 2px solid #be1c1c;
+  border-radius: 999px;
+  background: #b1cc15;
+  color: #4f3fc5;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.card button:hover {
+  background: #dcdae8;
+  transform: translateY(-2px);
+}
+
+.card button:focus-visible {
+  outline: 3px solid #849f7e;
+  outline-offset: 3px;
+}
+
+  .container {
+    min-height: 0;
+    padding: 32px 16px;
+    gap: 20px;
+  }
+
+  .card {
+    flex: 0 1 200px;
+  }
+
